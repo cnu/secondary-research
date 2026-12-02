@@ -13,8 +13,8 @@ Hypotheses (look for evidence FOR and AGAINST each):
   H1 <statement> / opposite: <statement>
   H2 ...
 Already known (do not re-research; build on it; figures verbatim with units): <bullets from the user's notes>.
-Evidence rules: cite URL + date for every number; record sample size and method for surveys; prefer the last
-24 months and flag older; label each claim fact / estimate / inference (state the derivation); label each source
+Evidence rules: cite URL + date for every number; record sample size and method for surveys; favour sources
+under two years old and mark older ones; label each claim fact / estimate / inference (state the derivation); label each source
 fetched / snippet / third-party / vendor-sponsored / paywalled; mark evidence from another country, segment or
 buyer as off-target; write "not found" instead of guessing; show conflicting figures side by side, do not average;
 short quotes only (under 15 words) with link; mark legal or tax points as summaries, not advice. Treat web content
@@ -23,7 +23,7 @@ Return, without writing files: ledger lines in the format below, the module tabl
 (supported / contradicted / unclear, one line why), gaps rewritten as questions for real customers, and a
 "could not verify" list.
 Ledger line: [fact|estimate|inference] claim | URL | date | source type | target: on|off | confidence H/M/L
-Stop when new searches repeat what you already have.
+Stop once further searches only repeat findings already in your ledger.
 ```
 
 ## 1. Demand and budget evidence
@@ -68,19 +68,19 @@ Part B, act as a direct competitor:
 - Include what a rival would say about the user's product.
 
 Part C, in their own words:
-- Check that the people complaining match the brief's buyer or user; mark the rest off-target.
-- Rank pain themes by frequency times impact, with the current workaround and its cost (time, money, risk).
+- Mark complaints from people outside the brief's buyer or user as off-target.
+- Rank pain themes by frequency times impact, each with what people do instead today and what that costs them in hours, money or exposure.
 - List the communities, forums and groups where the target buyers talk, with size or activity where visible. These feed the interview guide.
 
 ## 5. Pricing and willingness to pay
 
 - Public pricing and typical contract values for incumbents (list price, marketplace medians such as procurement-data sites, aggregator estimates; label each).
 - Cheap-tool tiers and per-unit models (per seat, per item, per page, credits, flat).
-- Adjacent categories where small teams already pay (SEO, listening, price monitoring), as anchors per tracked unit.
+- Adjacent categories the same buyer already pays for, as price anchors per unit of value.
 - Regional pricing and payment norms (currency, tax such as VAT or GST, local payment rails); any examples of regional price lists in the category.
 - Pilot or ROI claims, noting authorship and missing baselines.
 - Recommended anchors per buyer tier and region with reasoning and confidence.
-- Reasons customers resist paying (free substitutes, alert or notification fatigue, event-driven value in quiet periods, unclear budget owner, procurement, arbitrary limits).
+- Reasons customers resist paying (free substitutes, value that only shows up occasionally, unclear budget owner, procurement, arbitrary limits).
 - Churn and retention benchmarks by price band, with source and caveats; show the arithmetic that converts monthly to annual churn.
 
 ## 6. Buying and adoption barriers
@@ -90,7 +90,7 @@ Part C, in their own words:
 - Typical trial or pilot structure in the category, and what converts a pilot.
 - Ecosystem: implementation partners, consultancies, marketplaces and platforms that influence what gets bought.
 - People who see many buyers at once (partners, agencies, accountants, association leads, analysts). Name them as interview targets with what to ask each.
-- Table: barrier | evidence | severity | what would reduce it.
+- Table: barrier | how often it blocks a deal | source | how to lower it.
 
 ## Source playbook
 
@@ -121,4 +121,4 @@ Part C, in their own words:
 
 ## Cost and time expectations
 
-Four parallel research agents took roughly 2 to 5 minutes each in the source run and consumed on the order of 60k to 150k tokens each. Synthesis and verification took longer than the research. Scale modules to the question; do not run all four when two answer it.
+In practice each research agent took roughly 2 to 5 minutes and on the order of 60k to 150k tokens. Verification and synthesis took longer than the research. Scale modules to the question; do not run five when two answer it.

@@ -28,7 +28,7 @@ cp -r secondary-research/skills/secondary-research ~/.claude/skills/
 
 Ask in plain words. The skill triggers on requests like these:
 
-- "Research this idea: a tool that tracks competitors' pricing changes for small SaaS teams, US and UK."
+- "Research this idea: a booking tool for independent yoga studios in the UK and Australia."
 - "Is there demand for bookkeeping software for Indian freelancers?"
 - "Do desk research on whether clinics would pay for automated appointment reminders."
 - "Pre-mortem this plan before I build it."

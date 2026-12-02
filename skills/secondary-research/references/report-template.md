@@ -59,7 +59,7 @@ Not verified, blocked, conflicting. Corrections to earlier assumptions. Legal it
 
 - Five reasons, each in a different failure category where possible: acquisition or distribution, buyer or budget, substitution, retention, unit economics or quality or legal.
 - Each "first data to check" must be something obtainable in an afternoon (a keyword pull, a competitor's pricing page, a test against the free substitute, a calculation on data the user already owns).
-- Prefer checks the user's own data can answer (for example, an existing dataset of events to measure how often there is anything worth alerting about).
+- Prefer checks the user's own data can answer (for example, an export of past orders, tickets or sign-ups that shows how often the problem occurs).
 - Show the unit-economics arithmetic: lifetime value is roughly ARPA x gross margin / monthly churn; maximum affordable acquisition cost follows from it.
 
 ## Verdict wording

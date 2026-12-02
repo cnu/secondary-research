@@ -12,14 +12,14 @@ The ledger keeps findings small, checkable and reusable. Agents return ledger li
 - **source type**: fetched, snippet, third-party, vendor-sponsored, paywalled.
 - **target**: `on` if the evidence is about the brief's country, segment and buyer; `off` (with what it is about instead) if not.
 - **confidence**: H only for a fetched, independent, recent source on target. Snippets and vendor-sponsored sources are at most M.
-- Sources older than 24 months: add `(old)` after the date.
+- Sources more than two years old: add `(old)` after the date.
 - Conflicting sources: one line each, next to each other, never averaged.
 
 Examples:
 
 ```
-[fact] 41% of surveyed product marketers own competitive-intel budget (n=312, online survey) | https://example.org/report | 2025-09 | vendor-sponsored | target: on | M
-[inference] ~6,000 US SaaS companies with 50-500 staff and a PMM role; derived from: 14k SaaS cos in range (source above) x 43% with PMM job posts | - | 2026-12 | - | target: on | L
+[fact] 38% of surveyed clinic managers say no-shows are their top revenue leak (n=240, online survey) | https://example.org/report | 2025-09 | vendor-sponsored | target: on | M
+[inference] ~9,000 independent dental clinics in the UK with 3+ chairs; derived from: 12k registered practices (source above) x 75% independent | - | 2026-12 | - | target: on | L
 [fact] Cheapest paid tier $39/mo billed annually ($49 monthly) | https://example.com/pricing | 2026-12 | fetched | target: on | H
 ```
 

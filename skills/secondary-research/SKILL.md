@@ -7,7 +7,7 @@ description: Run rigorous secondary (desk) research on any idea, market, product
 
 Desk research answers "what does public evidence say?" It cannot prove demand. It can find where a hypothesis is already contradicted, where evidence is missing, and which conversations and tests to run next. Write the output so a reader can tell, for every claim, how much to trust it. A confident number from a vendor blog is worth less than an honest "not found".
 
-The guardrails below come from real runs (one validated a B2B SaaS idea across three countries with four parallel research agents) and from what went wrong or nearly went wrong there.
+The guardrails below come from real validation runs with parallel research agents, and from what went wrong or nearly went wrong in them.
 
 ## Workflow
 
@@ -76,11 +76,11 @@ While agents run, do not duplicate their searches. Inspect local datasets or wri
 
 ### Evidence rules (put these in every brief)
 
-1. Cite a URL and a date for every number. Record sample size and method for surveys. Prefer sources from the last 24 months and flag older ones.
+1. Cite a URL and a date for every number. Record sample size and method for surveys. Favour sources under two years old; mark anything older as old.
 2. Label each claim **fact**, **estimate** (someone else's projection) or **inference** (yours, with the derivation stated).
-3. Label each source: **fetched** (page actually read), **snippet** (search result text only), **third-party aggregator**, **vendor-sponsored**, **paywalled abstract**. Snippets and aggregators are leads, not facts.
+3. Label each source: **fetched** (page actually read), **snippet** (search result text only), **third-party** (an aggregator), **vendor-sponsored**, **paywalled** (abstract only). Snippets and third-party figures are leads, not facts.
 4. If a number cannot be found, write "not found". Never fill gaps from memory or plausible guesses.
-5. Vendor-sold market-size reports vary by orders of magnitude (one run saw $23.5M to $96B for one category). Report the spread and do not triangulate from them.
+5. Vendor-sold market-size reports vary by orders of magnitude (estimates for a single category can differ a thousandfold). Report the spread and do not triangulate from them.
 6. When sources conflict, show both, say which is more reliable and why, and do not average. Check units (per month vs annual billing, per record vs per page).
 7. Mark evidence from a different country, segment or persona than the brief as **off-target**. It can inform; it does not validate.
 8. Reviews and community quotes: short snippets only (under 15 words), with link; count or describe frequency rather than reproducing text.
@@ -92,9 +92,9 @@ While agents run, do not duplicate their searches. Inspect local datasets or wri
 Agent reports are model output. Before relying on them:
 
 - Spot-check the three to five claims that would change the verdict. Open the primary page if a headline figure comes from a snippet.
-- Check the user's own claims about competitors against the live pages. A product document written weeks earlier is usually stale (in one run a competitor's price, slot counter and user count had all changed). Report each correction in a table.
+- Check the user's own claims about competitors against the live pages. A product document written weeks earlier is usually stale (in one run a competitor's price, plan limits and published user count had all changed). Report each correction in a table.
 - Where the user owns local artifacts that can answer a question (a manifest, a listing, a config, a dataset), read them rather than relying on web research, and say what you checked.
-- Reconcile conflicts across agents and against the user's notes. In one run this caught stale prices in the user's own notes (a plan that had since gone up by half, and a monthly price that was really the annual rate) and a pricing page that contradicted the limits page.
+- Reconcile conflicts across agents and against the user's notes. In one run this caught stale prices in the user's own notes (a price that had since gone up, and a monthly price that was really the annual rate) and a pricing page that contradicted the limits page.
 - When a headline finding rests on a platform policy, a rate card or a legal clause, send one more agent to read the primary page and quote it. Before telling the user a number in their plan is wrong, re-read how the plan defines it.
 - Note items blocked by access limits (see "Access gotchas" in `references/modules.md`). If a key source type was unreachable, say the evidence is thin there and what to run from another machine.
 - Save each module's ledger to `ledger-<module>.md` and update every hypothesis in `brief.md` to **supported**, **contradicted** or **unclear**, with one line on the evidence that moved it.
@@ -105,12 +105,12 @@ Use `references/report-template.md` and save the result as `report.md`. The shap
 
 1. **Bottom line**: verdict, confidence, and the single biggest risk. Wording follows the evidence: "mixed, leaning nice-to-have, low confidence" beats a firm answer the data cannot support.
 2. **Hypothesis scorecard**: each hypothesis, its status, and the evidence behind it.
-3. Per-segment and per-country table. Say plainly where no data exists; do not imply parity. Compare markets only on the same segment and proposition.
-4. Findings by module, each with a source-quality column.
+3. Demand: urgent with budget or nice-to-have, per segment and per country, plus market size if sized. Say plainly where no data exists; do not imply parity. Compare markets only on the same segment and proposition.
+4. Tests that would prove or disprove demand, with thresholds. Label thresholds "heuristic, not sourced" unless a benchmark is cited.
 5. Tailwinds and headwinds with a net assessment per country and per data source or input.
-6. Pre-mortem: assume failure within 12 months; top 5 reasons across acquisition, retention, unit economics and distribution (add substitution and trust where relevant), each with the first data to check.
-7. Tests that would prove or disprove demand, with thresholds. Label thresholds "heuristic, not sourced" unless a benchmark is cited.
-8. Interview guide and caveats: what was not verified, blocked, or conflicting.
+6. Workarounds, incumbents, pricing and buying barriers, each finding with its source quality.
+7. Pre-mortem: assume failure within 12 months; top 5 reasons across acquisition, retention, unit economics and distribution (add substitution and trust where relevant), each with the first data to check.
+8. Interview guide, then caveats: what was not verified, blocked, or conflicting.
 
 Prefer tables and short bullets. Put the verdict and the next action where a skimming reader sees them. Keep the user's own writing style rules (for example, no em dashes) when the project defines them.
 
@@ -126,7 +126,7 @@ Distinguish "desk research says" from "only users can tell us".
 ## Judgment calls that matter
 
 - **Do not rescue the hypothesis.** If the best evidence points to nice-to-have or an occupied market, say it. The user pays for the truth, not agreement. Equally, absence of public data is not proof of absence; say "not visible" when reports are gated.
-- **Buyer versus user.** Check who actually holds the budget. In one run the persona in the docs (product managers) was not the budget owner (product marketing, sales enablement).
+- **Buyer versus user.** Check who actually holds the budget. The persona in the docs is often not the person who signs off the spend.
 - **Substitutes include free and "do nothing".** The real competitor is often a spreadsheet, a free tier, or a general AI assistant with scheduled tasks.
 - **Legal and access risk can reshape the product.** If a data source has terms or technical barriers, treat it as a product risk and cost, not a footnote.
 - **Cost discipline.** Say what you are about to spend (number of agents) in one line. Stop a module when new searches repeat what the ledger holds. If a first pass makes the answer clear, stop expanding.
