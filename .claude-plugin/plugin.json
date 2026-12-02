@@ -1,0 +1,22 @@
+{
+  "name": "research",
+  "displayName": "Secondary Research",
+  "description": "Desk research for Claude Code: validate an idea, market or decision from public sources, with every claim graded, a hypothesis scorecard, a pre-mortem and an interview guide for what desk research cannot settle.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Srinivasan Rangarajan",
+    "url": "https://github.com/cnu"
+  },
+  "homepage": "https://cruns.com/products/secondary-research/",
+  "repository": "https://github.com/cnu/secondary-research",
+  "license": "MIT",
+  "keywords": [
+    "research",
+    "desk-research",
+    "market-research",
+    "validation",
+    "startup",
+    "pre-mortem",
+    "customer-interviews"
+  ]
+}

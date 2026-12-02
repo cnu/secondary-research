@@ -1,0 +1,15 @@
+{
+  "name": "secondary-research",
+  "description": "Desk research skill for Claude Code",
+  "owner": {
+    "name": "Srinivasan Rangarajan",
+    "url": "https://github.com/cnu"
+  },
+  "plugins": [
+    {
+      "name": "research",
+      "source": "./",
+      "description": "Validate an idea, market or decision from public sources: evidence-graded verdict, hypothesis scorecard, pre-mortem and interview guide."
+    }
+  ]
+}
